@@ -78,6 +78,6 @@ will get subtly wrong behaviour, not a shortcut.
 
 ## Before submitting a change
 
-Run `cargo test`. If you changed `src/policy/`, make sure you added a
+Run `cargo test --workspace --locked`, `cargo fmt --check`, and `cargo clippy --all-targets -- -D warnings`. See `.claude/skills/verify/SKILL.md` for the full verification checklist and `SECURITY.md` for security boundaries. If you changed `src/policy/`, make sure you added a
 test, per `CONTRIBUTING.md`'s testing expectations, this is checked in
 review, not just suggested.
